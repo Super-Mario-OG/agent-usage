@@ -1,13 +1,13 @@
 {
   "agents": [
     {
-      "detail": "Free weekly limit: 28% used · Additional tokens: 1% used (4.9B tokens left)",
+      "detail": "Free weekly limit: 29% used · Additional tokens: 1% used (4.9B tokens left)",
       "id": "muse",
       "name": "Muse",
-      "percent_left": 72,
-      "percent_used": 28,
+      "percent_left": 71,
+      "percent_used": 29,
       "plan": "Free",
-      "reported_at": "2026-12-01T22:06:27-05:00",
+      "reported_at": "2026-12-01T23:06:34-05:00",
       "resets": "Wed Dec 2 at 3:58 AM EST",
       "source": "live"
     },
@@ -56,6 +56,6 @@
       "source": "none"
     }
   ],
-  "generated_at": "2026-12-01T22:07:04-05:00",
+  "generated_at": "2026-12-01T23:07:02-05:00",
   "version": 1
 }
