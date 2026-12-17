@@ -7,7 +7,7 @@
       "percent_left": 93,
       "percent_used": 7,
       "plan": "Free",
-      "reported_at": "2026-12-17T10:06:46-05:00",
+      "reported_at": "2026-12-17T11:06:42-05:00",
       "resets": "Wed Dec 23 at 3:58 AM EST",
       "source": "live"
     },
@@ -56,6 +56,6 @@
       "source": "none"
     }
   ],
-  "generated_at": "2026-12-17T10:07:52-05:00",
+  "generated_at": "2026-12-17T11:07:36-05:00",
   "version": 1
 }
