@@ -7,7 +7,7 @@
       "percent_left": 100,
       "percent_used": 0,
       "plan": "Power",
-      "reported_at": "2026-12-23T05:06:42-05:00",
+      "reported_at": "2026-12-23T06:06:20-05:00",
       "resets": "Wed Dec 30 at 3:58 AM EST",
       "source": "live"
     },
@@ -56,6 +56,6 @@
       "source": "none"
     }
   ],
-  "generated_at": "2026-12-23T05:06:44-05:00",
+  "generated_at": "2026-12-23T06:06:20-05:00",
   "version": 1
 }
